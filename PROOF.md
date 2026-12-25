@@ -51,7 +51,7 @@ Then
 
 ```math
 B^{-1}\int_0^\infty\sum_d v_d(t)^2\,dt=Q(K_W),\qquad
- B^{-1}\int_0^\infty v_0(t)^2\,dt=P(D_W). \tag{1}
+ B^{-1}\int_0^\infty v_0(t)^2\,dt=P(D_W). \qquad\text{(1)}
 ```
 
 Indeed $x-y=x'-y'$ becomes $x+y'=x'+y=s$. Integrate $t^m e^{-st}$, obtaining $m!/s^{m+1}$, and average both orientations of each of the new pairs. For $d=0$ take $x=y$ and $x'=y'$ and average the two orientations of $(x,x')$.
@@ -78,7 +78,7 @@ Thus $`\int_{\mathbb R}X^2\,du=\int_0^\infty G^2\,dt=BR`$ and $`\int X^4\,du=\in
 
 ```math
 Q(K)\ge P\left(D+\frac{2}{c}\sum_i b_i p_i\right)
-      +\frac{\alpha}{B}\int X^4\,du-\rho-o(1),\qquad \rho=\frac{\sum_i b_i^2}{c}. \tag{2}
+      +\frac{\alpha}{B}\int X^4\,du-\rho-o(1),\qquad \rho=\frac{\sum_i b_i^2}{c}. \qquad\text{(2)}
 ```
 
 Here and below all little-oh errors tend to zero as $B\to\infty$, uniformly in the window for fixed $A$ and fixed data.
@@ -123,14 +123,14 @@ using $`2q_sq_v\le q_s^2+q_v^2`$ and $\sum_{v\ge1}(s+v)^{-2}\le1/s$. With $q=\ba
 Take a positive number $T$ and a polynomial $e$ satisfying on the unit square
 
 $$
- 4(g-1)(K(z,w)-T)\le e(z)+e(w). \tag{3}
+ 4(g-1)(K(z,w)-T)\le e(z)+e(w). \qquad\text{(3)}
 $$
 
 Write $C(z)=2(K(z,z)-T)+e(z)$. On a fiber of size $k$ without a double, each entry has two identical split coordinates counting itself and its reversal. Apply (3) to the other $k-2$ entries. The sum of all kernel entries is at most
 
 ```math
 T k^2+\sum_{u\in\mathcal B_s} C(z_u)
-       +\frac{k-2g}{2g-2}\sum_{u\in\mathcal B_s}e(z_u). \tag{4}
+       +\frac{k-2g}{2g-2}\sum_{u\in\mathcal B_s}e(z_u). \qquad\text{(4)}
 ```
 
 This also holds for the empty fiber. Fibers with doubles have total harmonic weight $O_A(1)$ since $`\sum_{x\in A}1/x\lt \infty`$; the same is true of finitely many exceptional targets. Otherwise $k\le2g$ by evenness.
@@ -141,7 +141,7 @@ This also holds for the empty fiber. Fibers with doubles have total harmonic wei
 Let $`J=D+(2/c)\sum_i b_i p_i-C`$. Combining with (2) shows that the following expression is bounded above by $T Q(1)+o(1)$ for coverage, or $2gTR+o(1)$ for growth:
 
 ```math
-P(J)+\frac{\alpha}{B}\int X^4\,du-\rho. \tag{5}
+P(J)+\frac{\alpha}{B}\int X^4\,du-\rho. \qquad\text{(5)}
 ```
 
 ## 5. A signed spectral correction
@@ -155,7 +155,7 @@ m(y)=\sum_{j=0}^{12}\frac{q_j}{(2j)!}\prod_{l=0}^{j-1}(y+(2l+1)^2).
 We use a positive parameter $\tau$ and check the single polynomial condition
 
 $$
- m(y)\ge m(0)-\alpha\tau\quad\text{for all } y\ge0. \tag{6}
+ m(y)\ge m(0)-\alpha\tau\quad\text{for all } y\ge0. \qquad\text{(6)}
 $$
 
 To justify it, let $`Y_j(u)=\sqrt t\sum_{x\in F}(xt)^j e^{-xt}`$ with $t=e^{-u}$, so $Y_0=X$ and $`Y_{j+1}=Y_j'+(j+1/2)Y_j`$. Since $1-z=4xy/(x+y)^2$ on a pair, integration gives $BP((1-z)^j)=4^j\int Y_j^2/(2j)!$. By Plancherel, with the unitary transform using $e^{-i\xi u}$,
@@ -167,7 +167,7 @@ BP(J)=\int_{\mathbb R}m(4\xi^2)|\widehat X(\xi)|^2\,d\xi.
 Set $\mathcal D=m(-4\partial_u^2)-m(0)+\alpha\tau$. This quadratic form is nonnegative by (6). Let $\chi$ be a smooth cutoff equal to one on $I$, zero outside its one-unit enlargement, with uniformly bounded derivatives through order 24 (translate fixed smooth transitions). Expand nonnegativity on $`X-\sqrt\tau\,\chi`$. Since $X$ is uniformly bounded and $\mathcal D\chi=\alpha\tau$ on $I$, this gives
 
 ```math
-BP(J)\ge (m(0)-\alpha\tau)BR+2\alpha\tau^{3/2}\int_I X-\alpha\tau^2 B-O_A(1). \tag{7}
+BP(J)\ge (m(0)-\alpha\tau)BR+2\alpha\tau^{3/2}\int_I X-\alpha\tau^2 B-O_A(1). \qquad\text{(7)}
 ```
 
 There is no bound on derivatives of $X$ needed for the error: move the differential operator onto $\chi$ in the cross term. All functions for the identity are smooth and rapidly decreasing for each finite $F$.
@@ -181,7 +181,7 @@ $$
 proves that (5) is at least
 
 $$
- (m(0)+2\alpha\tau)R-(\rho+\alpha\tau^2)-o(1). \tag{8}
+ (m(0)+2\alpha\tau)R-(\rho+\alpha\tau^2)-o(1). \qquad\text{(8)}
 $$
 
 In fact the normalized integral of the displayed nonnegative remainder, multiplied by $\alpha$, may be retained on the lower-bound side.
